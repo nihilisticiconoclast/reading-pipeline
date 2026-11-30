@@ -4,6 +4,18 @@
 
 <!-- routine appends here, newest first -->
 
+### 2026-W49
+
+**Highbrow**
+- **Austerlitz** — W. G. Sebald (2001; Eng. trans. Anthea Bell). A chance meeting in an Antwerp waiting room draws the narrator into the life of Jacques Austerlitz, a man who slowly excavates the Prague childhood and the Kindertransport that a lifetime of suppression had walled off, told in long unparagraphed sentences threaded with uncaptioned photographs. Translated German literary fiction, a language and tradition the shelves have never held: formally strange to its architecture — digressive, memory-looping, documentary — philosophically serious about time, place and what the mind buries to survive, rigorous in its diction and utterly unsentimental beneath the grief; the last novel of a writer many held to be Europe's finest.
+- **The Left Hand of Darkness** — Ursula K. Le Guin (1969). An envoy from a galactic federation is sent alone to the frozen world of Gethen, whose people are ambisexual — neither man nor woman except once a month — and must learn to read an alien politics he keeps misgendering, in a novel built as an ethnographic dossier of reports, myths and field notes. Literary New Wave SF from an author the persona names: ideas-first about gender, nation and otherness, formally strange in its nested documentary structure, rigorous as anthropology and cold to the bone — winner of the Hugo and Nebula and a foundational text of the form.
+- **Why Nations Fail** — Daron Acemoglu & James A. Robinson (2012). Ranging from colonial Mexico to the two Koreas to medieval Venice, the authors argue that prosperity turns not on geography or culture but on whether a society's political and economic institutions are "inclusive" or "extractive" — who is allowed to participate, and who is merely milked. Narrative nonfiction in economics and political economy, a blind spot: ideas-first and comparative, rigorous and relentlessly argued from cases, unsentimental about where wealth really comes from — by two of the 2024 economics Nobel laureates.
+
+**Lowbrow**
+- **Snow Crash** — Neal Stephenson (1992). A pizza-delivering, sword-wielding hacker called Hiro Protagonist chases a drug-and-computer-virus called Snow Crash through a balkanised near-future America and its shared virtual Metaverse, uncovering a scheme to reprogram human minds rooted in ancient Sumerian myth and the deep structure of language. Comfort cyberpunk that is pure propulsive fun yet genuinely idea-dense — a riff on memetics, neurolinguistics and religion as information — witty, fast and never sentimental, from a fresh author on the shelf.
+- **The Innocent** — Ian McEwan (1990). A naïve young English telephone engineer is seconded to a joint CIA–MI6 operation tunnelling under 1950s Berlin to tap Soviet cables, and his first love affair collides with the paranoia of the trade in a way that turns coldly, grotesquely irreversible. Comfort espionage in the well-loved cold-weather vein but a fresh, literary author: tradecraft-grounded (built on the real Operation Gold), tautly plotted and utterly unsentimental about innocence, loyalty and what people will do under pressure.
+- **Mystery in White** — J. Jefferson Farjeon (1937). When a train is stranded in a blizzard, a handful of passengers trudge to a nearby country house to find the fires lit, the table laid and not a soul at home — and a murderer somewhere in the snow outside. Golden-Age crime at its most atmospheric and precisely engineered — a fair-play Christmas puzzle thick with snow, unease and quiet wit — from J. Jefferson Farjeon, a fresh author for a well-loved vein, and a Sunday Times-bestselling British Library Crime Classic.
+
 ### 2026-W48
 
 **Highbrow**
